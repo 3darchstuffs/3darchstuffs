@@ -51,6 +51,12 @@ Nanite can be re-enabled later; Part 1 demos reduction with Nanite off so triang
 - Product: Optimization and Workflow Utility Toolkit for Unreal Engine 5.7+
 - Related: [Datasmith Post Import Plugin](https://3darchstuffs.com/products/datasmith-import-companion-plugin-for-unreal-archviz-projects)
 
+## LinkedIn promo pack
+
+Copy-paste posts, Part 1 variants, Parts 2–6 templates, engagement hooks, first-comment CTAs, and a 2-week calendar:
+
+→ [linkedin/](./linkedin/)
+
 ## Links
 
 - YouTube: [youtube.com/@3darchstuffs](https://www.youtube.com/@3darchstuffs)
