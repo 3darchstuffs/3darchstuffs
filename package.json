@@ -1,0 +1,14 @@
+{
+  "name": "3darchstuffs-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "markdownlint-cli2 README.md",
+    "preview": "node scripts/preview-server.mjs",
+    "validate": "npm run lint && test -f dist/preview.html"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "^0.17.2",
+    "marked": "^15.0.12"
+  }
+}
